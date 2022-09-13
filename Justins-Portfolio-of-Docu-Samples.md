@@ -5,3 +5,4 @@ Here is my documentation
 | column 1 | column 2 | column 3 |
 --- | --- | ---
 
+![This is a picture](https://github.com/xjrowex16/Practice-/blob/main/1662911534017.jpeg)
